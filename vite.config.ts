@@ -6,6 +6,9 @@ import react from "@vitejs/plugin-react";
 export default defineConfig({
   base: "./",
   plugins: [react(), tailwindcss()],
+  server: {
+    allowedHosts: true,
+  },
   build: {
     chunkSizeWarningLimit: 5000,
     outDir: "_dist",
