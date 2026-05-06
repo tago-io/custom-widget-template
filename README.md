@@ -1,3 +1,8 @@
+<br/>
+<p align="center">
+  <img src="https://assets.tago.io/tagoio/tagoio.png" width="200px" alt="TagoIO"></img>
+</p>
+
 # TagoIO Custom Widget Template
 
 A React + TypeScript + Vite + Tailwind starter for building [TagoIO Custom Widgets](https://docs.tago.io/docs/tagoio/widgets/custom-widget/).
@@ -10,25 +15,6 @@ npm run dev
 ```
 
 The dev server runs on `http://localhost:5173`. In TagoIO, create a Custom Widget and set the URL to your forwarded local address to test in real time.
-
-## Before building for production
-
-Update the `build` script in `package.json` with your **Profile ID** and **folder name**:
-
-```json
-"build": "vite build --base /YOUR_PROFILE_ID/storage/YOUR_FOLDER/"
-```
-
-| Segment | Description |
-|---|---|
-| `YOUR_PROFILE_ID` | Your TagoIO profile ID — the long alphanumeric string found in **Account → Profile** |
-| `storage` | Always `storage` — do not change this |
-| `YOUR_FOLDER` | The folder name you created in **TagoIO Files** where you will upload the widget |
-
-Example:
-```json
-"build": "vite build --base /635882e523251c00110779fa/storage/my-widget/"
-```
 
 ## Deploying
 
