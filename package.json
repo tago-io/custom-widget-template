@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base /PROFILE_ID/storage/FOLDER_NAME/",
+    "build": "vite build --base /635882e523251c00110779fa/storage/custom_widget_one/",
     "lint": "eslint .",
     "preview": "vite preview"
   },

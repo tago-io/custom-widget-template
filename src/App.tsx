@@ -1,11 +1,10 @@
-import { useRealtimeData, useWidget } from "@tago-io/custom-widget-react";
+import { useWidget } from "@tago-io/custom-widget-react";
 
 import DataDisplay from "./components/DataDisplay";
 import SendDataForm from "./components/SendDataForm";
 
 export default function App() {
   const { isLoading, variables } = useWidget()
-  const { records } = useRealtimeData()
 
   if (isLoading) {
     return (
@@ -22,15 +21,13 @@ export default function App() {
     )
   }
 
-  const variableNames = variables.map((v) => v.variable)
-
   return (
     <div className="flex flex-col h-screen overflow-hidden bg-slate-100">
-      <div className="shrink-0 p-3 pb-2">
-        <SendDataForm variables={variableNames} />
+      <div className="flex-1 overflow-auto p-3 pb-2">
+        <DataDisplay />
       </div>
-      <div className="flex-1 overflow-auto px-3 pb-3">
-        <DataDisplay records={records} />
+      <div className="shrink-0 p-3 pt-0">
+        <SendDataForm variable={variables[0]?.variable ?? ''} />
       </div>
     </div>
   )
